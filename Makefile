@@ -15,7 +15,7 @@ JOBS := $(shell nproc)
 # QEMU ARM64 emulation can't sustain as many parallel GCC processes as the
 # host; cap Docker cross-builds to avoid cc1plus segfaults under heavy load.
 DOCKER_JOBS := $(shell echo $$(( $(shell nproc) < 4 ? $(shell nproc) : 4 )))
-DOCKER_IMAGE := pinnacle
+DOCKER_IMAGE := pinnacle-client
 
 # Mount the *parent* Pinnacle/ directory so both Pinnacle-Client and Pinnacle-HAL
 # are visible inside the container (CMakeLists.txt references ../Pinnacle-HAL/...).

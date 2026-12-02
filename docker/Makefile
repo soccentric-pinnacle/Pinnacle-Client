@@ -1,4 +1,4 @@
-IMAGE_NAME ?= pinnacle
+IMAGE_NAME ?= pinnacle-client
 
 .PHONY: build run clean delete-images
 
