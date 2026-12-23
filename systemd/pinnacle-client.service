@@ -1,6 +1,6 @@
 [Unit]
 Description=Pinnacle Client — gRPC daemon for IV&V hardware validation
-Documentation=https://github.com/SiliconCentric/Pinnacle-Client
+Documentation=https://github.com/soccentric-pinnacle/Pinnacle-Client
 After=network-online.target
 Wants=network-online.target
 StartLimitIntervalSec=60
